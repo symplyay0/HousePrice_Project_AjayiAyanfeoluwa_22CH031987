@@ -1,0 +1,6 @@
+Name: Ajayi Ayanfeoluwa
+Matric Number: 22CH031987
+Machine Learning Algorithm Used: Random Forest Regressor
+Model Persistence Method Used: Joblib
+Live URL of the hosted application: https://houseprice-project-ajayiayanfeoluwa.onrender.com
+GitHub repository link: https://github.com/symplyay0/HousePrice_Project_AjayiAyanfeoluwa_22CH031987
