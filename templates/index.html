@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>House Price Prediction</title>
+    <!-- Link to external CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h2>House Price Prediction</h2>
+        <form action="/predict" method="post">
+            <label>Overall Quality (1-10)</label>
+            <input type="number" name="OverallQual" step="1" min="1" max="10" required placeholder="e.g., 7">
+
+            <label>Ground Living Area (sq ft)</label>
+            <input type="number" name="GrLivArea" step="1" min="100" required placeholder="e.g., 1500">
+
+            <label>Total Basement Area (sq ft)</label>
+            <input type="number" name="TotalBsmtSF" step="1" min="0" required placeholder="e.g., 800">
+
+            <label>Garage Cars</label>
+            <input type="number" name="GarageCars" step="1" min="0" max="5" required placeholder="e.g., 2">
+
+            <label>Full Bathrooms</label>
+            <input type="number" name="FullBath" step="1" min="0" max="5" required placeholder="e.g., 2">
+
+            <label>Year Built</label>
+            <input type="number" name="YearBuilt" step="1" min="1800" max="2026" required placeholder="e.g., 2005">
+
+            <button type="submit">Predict Price</button>
+        </form>
+
+        <!-- Display prediction result -->
+        {% if prediction_text %}
+        <div class="result">{{ prediction_text }}</div>
+        {% endif %}
+    </div>
+</body>
+</html>
